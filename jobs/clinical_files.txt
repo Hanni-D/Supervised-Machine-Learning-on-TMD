@@ -1,0 +1,4 @@
+data/raw/clinical/pheno_tooth_blood.tsv__ data/processed/clinical/blood_sample0
+data/raw/clinical/pheno_tooth_habits.tsv__ data/processed/clinical/habits_sample0
+data/raw/clinical/pheno_tooth_mental.tsv data/processed/clinical/mental_sample0
+data/raw/clinical/pheno_tooth_sociodemog.tsv__ data/processed/clinical/sociodemog_sample0
